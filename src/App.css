@@ -1,0 +1,80 @@
+/* src/App.css */
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f8f8;
+  color: #333;
+}
+
+.app-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.app-header {
+  text-align: center;
+  padding: 30px 0;
+  border-bottom: 3px solid #3498db;
+  margin-bottom: 40px;
+  background-color: #ecf0f1;
+  border-radius: 5px;
+}
+
+.app-header h1 {
+  color: #2c3e50;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+    font-style: italic;
+    color: #7f8c8d;
+}
+
+.books-list-section h2, 
+.books-summary-section h2 {
+    border-left: 5px solid #3498db;
+    padding-left: 10px;
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+.books-grid {
+  display: grid;
+  /* Responsive grid: min of 300px, but allow flexibility */
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.books-summary-section {
+  padding: 25px;
+  background-color: #ecf0f1;
+  border-radius: 8px;
+  margin-top: 30px;
+}
+
+.books-summary-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.books-summary-section li {
+    padding: 5px 0;
+}
+
+.divider {
+    border: 0;
+    height: 1px;
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0), #3498db, rgba(0, 0, 0, 0));
+    margin: 40px 0;
+}
+
+.app-footer {
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 40px;
+  border-top: 1px solid #bdc3c7;
+  font-size: 0.85em;
+  color: #7f8c8d;
+}

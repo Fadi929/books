@@ -1,0 +1,63 @@
+/* src/components/BookCard.css */
+
+.book-card {
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  background-color: #ffffff;
+  display: flex; /* Ensures uniform height in the grid */
+  flex-direction: column;
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.book-title {
+  color: #2c3e50;
+  margin-top: 0;
+  margin-bottom: 10px;
+  border-bottom: 2px solid #ecf0f1;
+  padding-bottom: 8px;
+}
+
+.book-author {
+  font-style: italic;
+  margin-bottom: 15px;
+  color: #7f8c8d;
+}
+
+.book-details {
+  margin-bottom: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+.book-genre, .book-year {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 0.8em;
+  font-weight: bold;
+}
+
+.book-genre {
+  color: white;
+}
+
+/* Genre-specific background colors */
+.tag-fiction { background-color: #2ecc71; } 
+.tag-nonfiction { background-color: #3498db; } 
+.tag-mystery { background-color: #e67e22; }
+.tag-science { background-color: #9b59b6; }
+.tag-fantasy { background-color: #f1c40f; }
+
+.book-description {
+  color: #34495e;
+  font-size: 0.95em;
+  line-height: 1.5;
+  flex-grow: 1; /* Pushes the card content to the bottom */
+}
